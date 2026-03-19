@@ -7,7 +7,7 @@
   --green-light: #7a9e6e;
   --cream: #f0ede4;
   --cream-light: #f8f6f0;
-  --white: #ffffff;
+  --white: #eaecde;
   --text-dark: #2b2b2b;
   --text-mid: #555555;
   --text-light: #888888;
@@ -122,7 +122,7 @@ ul { list-style: none; }
 }
 
 .section-tag.light {
-  background: rgba(255,255,255,0.2);
+  background: rgba(234,236,222,0.2);
   color: var(--white);
 }
 
@@ -145,7 +145,7 @@ ul { list-style: none; }
   margin-bottom: 52px;
 }
 
-.section-sub.light { color: rgba(255,255,255,0.8); }
+.section-sub.light { color: rgba(234,236,222,0.8); }
 
 /* ===========================
    NAVBAR
@@ -156,7 +156,7 @@ ul { list-style: none; }
   left: 0;
   right: 0;
   z-index: 1000;
-  background: rgba(255,255,255,0.95);
+  background: rgba(234,236,222,0.95);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid rgba(58,74,51,0.08);
   transition: var(--transition);
@@ -271,8 +271,8 @@ ul { list-style: none; }
 
 .hero-tag {
   display: inline-block;
-  background: rgba(255,255,255,0.2);
-  color: rgba(255,255,255,0.9);
+  background: rgba(234,236,222,0.2);
+  color: rgba(234,236,222,0.9);
   font-weight: 700;
   font-size: 0.85rem;
   letter-spacing: 0.08em;
@@ -296,7 +296,7 @@ ul { list-style: none; }
 
 .hero-sub {
   font-size: 1.1rem;
-  color: rgba(255,255,255,0.85);
+  color: rgba(234,236,222,0.85);
   max-width: 480px;
   margin-bottom: 40px;
   line-height: 1.7;
@@ -321,11 +321,11 @@ ul { list-style: none; }
 
 .hero-btns .btn-outline {
   color: var(--white);
-  border-color: rgba(255,255,255,0.6);
+  border-color: rgba(234,236,222,0.6);
 }
 
 .hero-btns .btn-outline:hover {
-  background: rgba(255,255,255,0.15);
+  background: rgba(234,236,222,0.15);
   border-color: var(--white);
 }
 
@@ -336,9 +336,9 @@ ul { list-style: none; }
 }
 
 .hero-card {
-  background: rgba(255,255,255,0.15);
+  background: rgba(234,236,222,0.15);
   backdrop-filter: blur(16px);
-  border: 1px solid rgba(255,255,255,0.25);
+  border: 1px solid rgba(234,236,222,0.25);
   border-radius: 32px;
   padding: 48px 40px;
   text-align: center;
@@ -353,7 +353,7 @@ ul { list-style: none; }
   right: 20px;
   width: 52px;
   height: 52px;
-  color: rgba(255,255,255,0.35);
+  color: rgba(234,236,222,0.35);
   filter: drop-shadow(0 4px 8px rgba(0,0,0,0.15));
 }
 
@@ -364,7 +364,7 @@ ul { list-style: none; }
 }
 
 .hero-card-text {
-  color: rgba(255,255,255,0.85);
+  color: rgba(234,236,222,0.85);
   font-weight: 700;
   font-size: 0.95rem;
 }
@@ -448,6 +448,12 @@ ul { list-style: none; }
 .feature-icon {
   font-size: 2rem;
   margin-bottom: 12px;
+}
+
+.feature-icon img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
 }
 
 .feature-card h4 {
@@ -536,10 +542,16 @@ ul { list-style: none; }
 }
 
 .service-card.featured .service-icon-wrap {
-  background: rgba(255,255,255,0.2);
+  background: rgba(234,236,222,0.2);
 }
 
 .service-icon { font-size: 2rem; }
+
+.service-icon-img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
 
 .service-card h3 {
   font-family: var(--font-head);
@@ -557,7 +569,7 @@ ul { list-style: none; }
   margin-bottom: 20px;
 }
 
-.service-card.featured .service-desc { color: rgba(255,255,255,0.75); }
+.service-card.featured .service-desc { color: rgba(234,236,222,0.75); }
 
 .service-includes {
   margin-bottom: 24px;
@@ -582,8 +594,8 @@ ul { list-style: none; }
 }
 
 .service-card.featured .service-includes li {
-  color: rgba(255,255,255,0.8);
-  border-bottom-color: rgba(255,255,255,0.1);
+  color: rgba(234,236,222,0.8);
+  border-bottom-color: rgba(234,236,222,0.1);
 }
 
 .service-card.featured .service-includes li::before {
@@ -598,7 +610,7 @@ ul { list-style: none; }
 }
 
 .service-card.featured .service-price-block {
-  background: rgba(255,255,255,0.1);
+  background: rgba(234,236,222,0.1);
 }
 
 .price-row {
@@ -614,7 +626,7 @@ ul { list-style: none; }
   color: var(--text-mid);
 }
 
-.service-card.featured .price-label { color: rgba(255,255,255,0.75); }
+.service-card.featured .price-label { color: rgba(234,236,222,0.75); }
 
 .price-value {
   font-family: var(--font-head);
@@ -630,7 +642,7 @@ ul { list-style: none; }
 }
 
 .service-card.featured .price-value { color: var(--white); }
-.service-card.featured .price-value small { color: rgba(255,255,255,0.6); }
+.service-card.featured .price-value small { color: rgba(234,236,222,0.6); }
 
 /* ===========================
    LOCATION
@@ -735,9 +747,9 @@ ul { list-style: none; }
 }
 
 .contact-card {
-  background: rgba(255,255,255,0.12);
+  background: rgba(234,236,222,0.12);
   backdrop-filter: blur(8px);
-  border: 1px solid rgba(255,255,255,0.2);
+  border: 1px solid rgba(234,236,222,0.2);
   border-radius: var(--radius);
   padding: 24px 28px;
   display: flex;
@@ -748,7 +760,7 @@ ul { list-style: none; }
 }
 
 .contact-card:hover {
-  background: rgba(255,255,255,0.2);
+  background: rgba(234,236,222,0.2);
   transform: translateY(-4px);
   box-shadow: 0 12px 40px rgba(0,0,0,0.2);
 }
@@ -780,7 +792,7 @@ ul { list-style: none; }
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: rgba(255,255,255,0.65);
+  color: rgba(234,236,222,0.65);
   margin-bottom: 2px;
 }
 
@@ -792,7 +804,7 @@ ul { list-style: none; }
 
 .contact-card-arrow {
   font-size: 1.2rem;
-  color: rgba(255,255,255,0.5);
+  color: rgba(234,236,222,0.5);
   transition: var(--transition);
 }
 
@@ -806,9 +818,9 @@ ul { list-style: none; }
 =========================== */
 .footer {
   background: var(--green-dark);
-  border-top: 1px solid rgba(255,255,255,0.08);
+  border-top: 1px solid rgba(234,236,222,0.08);
   padding: 48px 0 32px;
-  color: rgba(255,255,255,0.7);
+  color: rgba(234,236,222,0.7);
 }
 
 .footer-inner {
@@ -816,7 +828,7 @@ ul { list-style: none; }
   grid-template-columns: 1.5fr 1fr 1fr;
   gap: 40px;
   padding-bottom: 40px;
-  border-bottom: 1px solid rgba(255,255,255,0.1);
+  border-bottom: 1px solid rgba(234,236,222,0.1);
   margin-bottom: 32px;
 }
 
@@ -868,7 +880,7 @@ ul { list-style: none; }
 }
 
 .footer-socials a {
-  background: rgba(255,255,255,0.1);
+  background: rgba(234,236,222,0.1);
   color: var(--white);
   width: 40px;
   height: 40px;
@@ -882,7 +894,7 @@ ul { list-style: none; }
 }
 
 .footer-socials a:hover {
-  background: rgba(255,255,255,0.2);
+  background: rgba(234,236,222,0.2);
   transform: translateY(-2px);
 }
 
